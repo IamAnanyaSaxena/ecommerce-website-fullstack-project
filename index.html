@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Inky Corner</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <h1 id="maintext">THE INKY CORNER</h1>
+    <nav class="navbar">
+        <div class="logo">🖋️ Inky</div>
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#pens">Pens</a></li>
+            <li><a href="#notebooks">Notebooks</a></li>
+            <li class="cart"><a href="cart.html">Cart (<span id="cart-count">0</span>)</a></li>
+        </ul>
+    </nav>
+
+    <section id="pens">
+
+        <div class="product-grid">
+            <div class="card">
+                <img src="pen1.png" class="img">
+                <hr><br>
+                <h3>Standard Model Black Pen</h3>
+                <p>₹<span class="price">290</span></p>
+                <button onclick="addToCart(290)">Add to Cart</button>
+            </div>
+
+            <div class="card">
+                <img src="highlighter.png" class="img">
+                <hr><br>
+                <h3>Pastel Highlighter Set</h3>
+                <p>₹<span class="price">480</span></p>
+                <button onclick="addToCart(480)">Add to Cart</button>
+            </div>
+
+            <div class="card">
+                <img src="fountain-pen.png" class="img">
+                <hr><br>
+                <h3>Minimal Fountain Pen</h3>
+                <p class="old-price">₹499</p>
+                <p>₹<span class="price">399</span></p>
+                <button onclick="addToCart(399)">Add to Cart</button>
+            </div>
+
+            <div class="card">
+                <img src="pentonic.png" class="img">
+                <hr><br>
+                <h3>Pentonics Pen (Set of 10)</h3>
+                <p>₹<span class="price">349</span></p>
+                <button onclick="addToCart(349)">Add to Cart</button>
+            </div>
+
+            <div class="card">
+                <img src="unipen.png" class="img">
+                <hr><br>
+                <h3>Uni Jetstream Ball Pen</h3>
+                <p>₹<span class="price">199</span></p>
+                <button onclick="addToCart(199)">Add to Cart</button>
+            </div>
+
+            <div class="card">
+                <img src="4in1pen.png" class="img">
+                <hr><br>
+                <h3>Kaco 4 in 1 Color Gel Pen</h3>
+                <p>₹<span class="price">279</span></p>
+                <button onclick="addToCart(279)">Add to Cart</button>
+            </div>
+
+            <div class="card">
+                <img src="pilot-v7.png" class="img">
+                <hr><br>
+                <h3>Pilot V7 Pen (Set of 2)</h3>
+                <p class="old-price">₹299</p>
+                <p>₹<span class="price">199</span></p>
+                <button onclick="addToCart(199)">Add to Cart</button>
+            </div>
+
+            <div class="card">
+                <img src="uniball-eyemacro.png" class="img">
+                <hr><br>
+                <h3>Uniball Eye Macro 0.7mm Rollerball Pen</h3>
+                <p>₹<span class="price">159</span></p>
+                <button onclick="addToCart(159)">Add to Cart</button>
+            </div>
+
+            <div class="card">
+                <img src="flair-ball-set.png" class="img">
+                <hr><br>
+                <h3>Flair Marathon Ball Pen Set</h3>
+                <p class="old-price">₹399</p>
+                <p>₹<span class="price">310</span></p>
+                <button onclick="addToCart(310)">Add to Cart</button>
+            </div>
+
+            <div class="card">
+                <img src="Scrikss-fountain.png" class="img">
+                <hr><br>
+                <h3>Scrikss 78MB Fountain Pen</h3>
+                <p class="old-price">1,999</p>
+                <p>₹<span class="price">1,658</span></p>
+                <button onclick="addToCart(1658)">Add to Cart</button>
+            </div>
+
+            <div class="card">
+                <img src="kaco-12-pen-set.png" class="img">
+                <hr><br>
+                <h3>Kaco Base 12 Mix Color Gel Pen Set</h3>
+                <p>₹<span class="price">520</span></p>
+                <button onclick="addToCart(520)">Add to Cart</button>
+            </div>
+        </div>
+    </section>
+
+</section>
+<footer class="site-footer">
+    <div class="footer-content">
+
+        <div class="footer-brand">
+            <h3>🖋️ The Inky Corner</h3>
+            <p>Thoughtfully curated stationery for creative minds.</p>
+        </div>
+
+        <div class="footer-links">
+            <h4>Quick Links</h4>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="cart.html">Cart</a></li>
+                <li><a href="login.html">Login</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-legal">
+            <h4>Legal</h4>
+            <p>© 2026 The Inky Corner™</p>
+            <p>All rights reserved.</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>Designed with love for stationery lovers</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
